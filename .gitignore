@@ -3,3 +3,9 @@ __pycache__
 .bills/
 
 .bills/
+
+.hostel_data.txt
+
+.hostel_data.txt.bak  
+
+.hostel_data_backup.txt
